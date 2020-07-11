@@ -8,4 +8,6 @@
 
 ##### Advantages to use a specific top object #####
 > All business objects starts for a generic object.
-> Using a common generic object means that business object methods parameters are mainly for a generic single object.
+> Using a common generic object means that business object methods parameters are mainly for a generic single object. 
+***
+##### Common methods are defined in the Base Object  #####
