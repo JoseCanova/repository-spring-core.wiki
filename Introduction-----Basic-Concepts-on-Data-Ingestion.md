@@ -8,7 +8,7 @@
 </div>
 <div>
 <strong> CSV as Source of Data </strong>
-<p>CSV is a common format of tabular data (each row corresponds to a tuple) for data exchange. For example on Postgres DB CSV format is used for export data content of a Table.<br /> The advantage of CSV files is that provides simplicity to processing (aka parsing) the file content, since each tuple can be converted into a <a href="https://docs.oracle.com/javase/8/docs/api/java/util/Dictionary.html" target="new">Dictionary</a> like object on 2 steps (line processing , column processing).
+<p><a href="//en.wikipedia.org/wiki/Comma-separated_values">CSV</a> is a common format of tabular data (each row corresponds to a tuple) for data exchange. For example on Postgres DB CSV format is used for export data content of a Table.<br /> The advantage of CSV files is that provides simplicity to processing (aka parsing) the file content, since each tuple can be converted into a <a href="https://docs.oracle.com/javase/8/docs/api/java/util/Dictionary.html" target="new">Dictionary</a> like object on 2 steps (line processing , column processing).
 <br />
 Data Ingestion of a CSV file into a RDBMS (considering any RDBMS compliant engine) table can be done over a pipeline of event oriented process (event means that a step in the processing pipeline will notify that its completed using an Observer Pattern , a MQ Broker or a reactive stream all of are satisfactory technologies to support multi step processing).
 <br />
