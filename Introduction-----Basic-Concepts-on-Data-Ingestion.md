@@ -8,7 +8,14 @@
 </div>
 <div>
 <strong> CSV as Source of Data </strong>
-<p>CSV is a common format of tabular data (each row corresponds to a tuple) for data exchange. For example on Postgres DB is used for export data content of a Table.<br /> The advantage of CSV files is that provides simplicity to processing (aka parsing) the file content, since each tuple can be converted into a <a href="https://docs.oracle.com/javase/8/docs/api/java/util/Dictionary.html" target="new">Dictionary</a> like object on 2 steps (line processing , column processing).
+<p>CSV is a common format of tabular data (each row corresponds to a tuple) for data exchange. For example on Postgres DB CSV format is used for export data content of a Table.<br /> The advantage of CSV files is that provides simplicity to processing (aka parsing) the file content, since each tuple can be converted into a <a href="https://docs.oracle.com/javase/8/docs/api/java/util/Dictionary.html" target="new">Dictionary</a> like object on 2 steps (line processing , column processing).
 <br />
-Data Ingestion of a CSV file into a RDBMS (considering any RDBMS compliant engine) table can be done over a pipeline of event oriented processing (event means that a step in the processing will notify using an Observer , a MQ Broker or a reactive stream all of are satisfactory technologies to support multi step processing)</p>
+Data Ingestion of a CSV file into a RDBMS (considering any RDBMS compliant engine) table can be done over a pipeline of event oriented process (event means that a step in the processing pipeline will notify that its completed using an Observer Pattern , a MQ Broker or a reactive stream all of are satisfactory technologies to support multi step processing).
+<br />
+Considering a CSV file is a 1 to 1 mapping over a RDBMS table, it also can be considered that a single tuple processing (aka CSV line) can be processed independently of the remaining lines of the CSV file. Which means that all lines are independent of each other.
+<br />
+A single point of attention of CSV format is that it's not carry the metadata of the tuple (collection of fields), it is conventioned that the metadata for CSV data is defined on other source of data (usually a SQL DDL of any format that describe the data format and its position in the CSV line.
+<br />
+So far, for a correct processing it's necessary that the data should be described  
+</p>
 </div>
