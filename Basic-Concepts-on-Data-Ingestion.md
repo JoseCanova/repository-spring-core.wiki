@@ -12,6 +12,6 @@ A single point of attention of CSV format is that it's not carry the metadata of
 <br />
 So far, for CSV processing it's necessary that the data should be described (the metadata) in a object structure that is capable to convert, validate over programming constraints and interacts with the "target storage" (the RDBMS it self). 
 <br />
-In the current programming was being choose the POJO Object Model.  
+In the current system was used the <a href="https://en.wikipedia.org/wiki/Plain_old_Java_object#:~:text=The%20term%20%22POJO%22%20initially%20denoted,JavaScript%20object%20of%20similar%20pedigree.">POJO Object Model</a>.  
 </p>
 </div>
