@@ -14,7 +14,7 @@ Data Ingestion of a CSV file into a RDBMS (considering any RDBMS compliant engin
 <br />
 Considering a CSV file is a 1 to 1 mapping over a RDBMS table, it also can be considered that a single tuple processing (aka CSV line) can be processed independently of the remaining lines of the CSV file. Which means that all lines are independent of each other.
 <br />
-A single point of attention of CSV format is that it's not carry the metadata of the tuple (collection of fields), it is conventioned that the metadata for CSV data is defined on other source of data (usually a SQL DDL of any format that describe the data format and its position in the CSV line.
+A single point of attention of CSV format is that it's not carry the metadata of the tuple (collection of fields), it is conventioned that the metadata for CSV data is defined on other source of data, usually a SQL DDL of any format that describe the data format and its position in the CSV line.
 <br />
 So far, for CSV processing it's necessary that the data should be described (the metadata) in a object structure that is capable to convert, validate over programming constraints and interacts with the "target storage" (the RDBMS it self). 
 <br />
