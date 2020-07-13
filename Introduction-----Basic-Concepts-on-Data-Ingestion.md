@@ -16,6 +16,8 @@ Considering a CSV file is a 1 to 1 mapping over a RDBMS table, it also can be co
 <br />
 A single point of attention of CSV format is that it's not carry the metadata of the tuple (collection of fields), it is conventioned that the metadata for CSV data is defined on other source of data (usually a SQL DDL of any format that describe the data format and its position in the CSV line.
 <br />
-So far, for a correct processing it's necessary that the data should be described  
+So far, for CSV processing it's necessary that the data should be described (the metadata) in a object structure that is capable to convert, validate over programming constraints and interacts with the "target storage" (the RDBMS it self). 
+<br />
+In the current programming was being choose the POJO Object Model.  
 </p>
 </div>
