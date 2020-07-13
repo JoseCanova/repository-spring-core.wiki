@@ -1,3 +1,4 @@
-## Default methods (Java 8 and above). ##
+## Default methods (Java 8 and above) , and common Patterns on Object Definition. ##
 #### With Java 8, the JPL offers default methods on interface definition. ####
-#### Default methods provides an excellent mechanism to offer a common object behavior which facilitates the integration of an Object Model into a pipeline processing. This means that an object of certain type T can respond to "method inquiry" augmenting the behavior of the Object from the JDK.  ####  
+#### Default methods provides an excellent mechanism to offer a common object behavior which facilitates the integration of an Object Model into a pipeline processing. This means that an object of certain type T can respond to "common business method" without specializing the method for a specific class of object and, with this augmenting the behavior of the Object from the JDK.  #### 
+#### It's also a good practice that when a property is defined in an Object following the Java Beans Specification the Object implements a common Interface that defines the Acessor the Mutator method of such property using Java Generic Definition ####  
